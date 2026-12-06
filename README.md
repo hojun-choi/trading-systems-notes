@@ -1,48 +1,58 @@
 # trading-systems-notes
 
-Notes on designing, operating, and reflecting on automated trading systems.
+A documentation repository for lessons learned while designing and operating automated trading systems.
 
-This repository is not meant to open-source profitable strategies or production live trading bots.  
-Instead, it documents the architectural decisions, operational trade-offs, and execution lessons I learned while building and experimenting with automated trading systems.
+The goal of this repository is not to publish profitable strategies or complete production trading bot implementations.  
+Instead, it records the architecture, execution structure, operational trade-offs, and design decisions that mattered most while building and experimenting with automated trading systems.
 
-## What this repository focuses on
+## What this repository covers
 
-- design notes for automated trading systems
-- operational lessons from running trading bots
-- execution structure and control flow
-- risk controls and failure handling
-- observability, logging, and operator intervention
-- why some systems were designed conservatively
-- why some strategy implementations remain private
+- Design notes on automated trading systems
+- Operational lessons and failure modes observed in practice
+- Execution structure and control flow
+- Risk control and failure handling
+- Observability, logging, and operator intervention
+- Why certain systems were designed conservatively
+- Why some strategy implementations are intentionally kept private
 
 ## What this repository does not include
 
-- live trading credentials
-- proprietary strategy logic
-- production trading code
-- venue-specific operational details that would significantly reduce replication cost
+- Live trading credentials
+- Proprietary strategy logic
+- Production trading code
+- Venue-specific operational details that materially lower replication cost
 
-## Why this repository exists
+## Why I maintain this repository
 
-Many trading ideas are easy to describe.  
-Building them into systems that can actually run, fail safely, and remain understandable under real operating conditions is much harder.
+Many trading ideas are easy to describe on paper.  
+Turning them into something that can run reliably, fail safely in unexpected states, and stay understandable to the operator is a very different problem.
 
-The purpose of this repository is to document that engineering side of trading systems.
+This repository records the **engineering side of automated trading systems**.
 
-Rather than focusing on strategy claims, I wanted to leave behind notes on questions such as:
+Rather than simply saying "I built strategy X," I wanted to leave clear answers to questions like:
 
-- why a simpler structure was chosen at a given stage
-- why some systems were built around conservative control
-- why execution feasibility mattered more than headline conditions
-- why observability was treated as part of the design rather than an afterthought
-- why some projects taught more through failure than through profit
+- Why did I choose a simpler architecture at a given stage?
+- Why did I prioritize conservative control over faster reactions?
+- Why did execution feasibility matter more than headline price conditions?
+- Why did I treat observability as part of the design rather than an afterthought?
+- Why did some projects teach me more through bottlenecks and failures than through profit?
 
-## Documents
+## Notes
 
 ### cex-arbitrage
-- [Korean](docs/cex-arbitrage_KR.md)
 - [English](docs/cex-arbitrage_EN.md)
+- [한국어](docs/cex-arbitrage_KR.md)
 
 ### binance-flash-bot
-- [Korean](docs/binance-flash-bot_KR.md)
 - [English](docs/binance-flash-bot_EN.md)
+- [한국어](docs/binance-flash-bot_KR.md)
+
+### crosscarry-lab
+- [English](docs/crosscarry-lab_EN.md)
+- [한국어](docs/crosscarry-lab_KR.md)
+- Public architecture & UI showcase: [hojun-choi/crosscarry-lab-public](https://github.com/hojun-choi/crosscarry-lab-public)
+
+### hyper-trade
+- [English](docs/hyper-trade_EN.md)
+- [한국어](docs/hyper-trade_KR.md)
+- Public architecture & UI showcase: [hojun-choi/hyper-trade-public](https://github.com/hojun-choi/hyper-trade-public)

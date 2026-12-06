@@ -46,3 +46,13 @@
 ### binance-flash-bot
 - [한국어](docs/binance-flash-bot_KR.md)
 - [English](docs/binance-flash-bot_EN.md)
+
+### crosscarry-lab
+- [한국어](docs/crosscarry-lab_KR.md)
+- [English](docs/crosscarry-lab_EN.md)
+- 공개 아키텍처·화면 저장소: [hojun-choi/crosscarry-lab-public](https://github.com/hojun-choi/crosscarry-lab-public)
+
+### hyper-trade
+- [한국어](docs/hyper-trade_KR.md)
+- [English](docs/hyper-trade_EN.md)
+- 공개 아키텍처·화면 저장소: [hojun-choi/hyper-trade-public](https://github.com/hojun-choi/hyper-trade-public)
